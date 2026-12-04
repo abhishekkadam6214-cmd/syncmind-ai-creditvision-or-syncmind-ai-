@@ -1,0 +1,10 @@
+{
+  "name": "Remix SyncMind AI — Meeting \u0026 Workflow Intelligence",
+  "description": "Convert meeting discussions into structured summaries, decisions, assigned tasks, carry-forward workflows, and knowledge handovers.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
